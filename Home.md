@@ -7,7 +7,104 @@ This kit contains basic set of activities which are recommended for the configur
 
 ## What this extension contains?
 
-### TODO
+### Advanced JCL with the below setup
+
+* Launcher
+* * ICI86P1 (Procedure): BR Launcher Utility
+* CTS Utilities
+* * CTSDEU: Erase Data
+* * CTSMAIL: Email or WTO
+* * CTSSYNC: Support 3495/3494 Devices
+* * CTSPMTST: Validate Pattern Definitions
+* * CTSTAPER: Test CA 1 Operating System Intercepts and Functions
+* * CTSVDBU: VSAM Database
+* * CTSVDBBK: Support the Tape Agent Database
+* * CTSXLIST: Export Virtual Volumes onto Physical Volumes
+* CA Dynam
+* * DYNCOMM: Support CA Dynam/T Interface Queue Processing
+* * DYNEXTRA: Build the Database Extract for DYNSYNC
+* * DYNFORMT: Format CA 1 CA Dynam/T Interface Queues
+* * DYNRELSE: Release CA Dynam/T Interface Queues
+* * DYNSYNC: Synchronize the CA Dynam/T Databases
+* * DYNUPDTE: Update the CA Dynam/T Databases
+* TMS
+* * TMSAGGR: Maintain Data Set Name Blocks
+* * TMSAUDEX: Extract TMC Audit Data
+* * TMSAUDIT: Analyze TMC Activity
+* * TMSBINQ: Print Volume, DSNB and CA 1 Control Records
+* * TMSBLDVR: Build TMC Volume Ranges Table
+* * TMSCKDTM: Verify Packed Fields in the TMC
+* * TMSCKLVL: Print and Verify Maintenance Levels of Resident Tape Processing Modules
+* * TMSCLEAN: List Scratch, Clean and Scratch Inventory Volumes
+* * TMSCLNOA: Clean and Mark Out-of-Area
+* * TMSCONVR: Convert Sequential Data Sets
+* * TMSCOPY: Back Up/Restore the TMC and Audit Data Set
+* * TMSCTLG: Remove Tapes from Catalog Control
+* * TMSCYCLE: Remove Tapes from Cycle Control
+* * TMSDATA: Produce TMS Sequential Data Sets
+* * TMSDELET: Activate, Deactivate TMC Volume Records
+* * TMSDISP: Perform Batch Auxiliary Disposition Processing
+* * TMSEXPDT: Reset Expiration Dates in the TMC
+* * TMSFORMT: Format, Extend the TMC and Audit Data Set
+* * TMSFVSN: Initialize DSNBs with Beginning Volume for Data Set
+* * TMSGRW: Produce Customized Reports on TMC and Audit Records
+* * TMSIDATA: Build a TMC from VSAM or Operating System Catalog Listing (EXTENTS)
+* * TMSINIT: Activate, Deactivate CA 1
+* * TMSINITD: Analyze hlq.CTAPOPTN Scratch Pool Management Members
+* * TMSLBLPR: Process External Tape Labels
+* * TMSMERGE: Merge TMC Data
+* * TMSMULV: Construct Multivolume Pointers for TMC Volume Records
+* * TMSOSCAT: Report on TMC/Operating System Catalog Discrepancies
+* * TMSPTRS: Maintain Multivolume, Multi-Data Set Chains
+* * TMSPULL: Produce Library Pull and Setup Lists
+* * TMSREMOV: Remove TMC Volume Records
+* * TMSRINIT: TMC EXTEND MONITOR
+* * TMSSMF: Recover Tape Activity from SMF Data
+* * TMSSMSUP: Update TMC With SMS Management Classes
+* * TMSSPLIT: Select Data from the TMC for Use by TMSMERGE
+* * TMSSTATS: Report Active System Options
+* * TMSTPNIT: Initialize Tape Volumes
+* * TMSTPPRO: Process Tape Volume Header Label Information
+* * TMSUDSNB: Apply Batch Updates to DSNB/Control Records
+* * TMSUNCAT: Uncatalog Tape Data Sets
+* * TMSUPDTE: Apply Batch Updates to TMC Volume Records
+* * TMSVMEDT: Validate the Vault Pattern Description Data Set
+* * TMSVMUPD: Update the TMC for Vault Management
+* * TMSVMVLT: Process the Vault Pattern Description Data Set and TMC Records
+* * TMSXTEND: Dynamic TMC Extend Process Control Program
+* * TMSPNIT, TMSPRTRS, TMSLSEQ1, TMSFUTR, TMSDELTA, TMSCSEQ1, TMSBSEQ1: Other TMS utilities
+* TSM
+* * TSMSUMDR: TSO / MON Performance Management - CA Product
+* * TSMDRVR: TSO / MON Performance Management - CA Product
+* * TSMPRMS: TSO / MON Performance Management - CA Product
+* * TSMJCL: TSO / MON Performance Management - CA Product
+* * TSMLIB: TSO / MON Performance Management - CA Product
+* MQ
+* * MQARCLOG, MQCLRDEL, MQDLQMON, MQMLOAD, MQMUNLD: MQ utilities
+* SAS
+* * SAS, SASHOST, SASSBCLP, SASSBEND, SASSBSTR, SASSDSCI, SASSJJCL, SASSTRLR, SASXA1: SAS utilities
+* Other file manipulation utilities
+* * IEHPROGM: Deleting and renaming datasets; catalog or uncatalog datasets other than VSAM
+* * IEHCOMPR: Compares data in sequential datasets.
+* * IERRCO00: This is a powerful IBM utility used to copy, sort or merge datasets.
+* * DFSORT: This is a powerful IBM utility used to copy, sort or merge datasets.
+* * SYNCSORT: Used to copy, merge or sort datasets with a high performance
+* * EQQEVPGM: Issue the TSO commands for Tivoli Workload Scheduler for z/OS in batch
+* * IEBGENER: Called by Procedure
+* * IEBPTPCH: Prints or punches records from a sequential or partitioned dataset.
+* * IEBISAM: Unloads, loads, copies and prints ISAM datasets.
+* * IEBUPDTE: Incorporates changes to sequential or partitioned datasets.
+* * IEBCOMPR: Compares records in sequential or partitioned data sets.
+* * IEBIMAGE: Manipulates several types of definitions (AKA images) for the IBM 3800
+* * IEBEDIT: Used to copy selected parts of a JCL.
+* * L0E0INIT: Initialize and Reinitialize CA 1
+* * GIMSMP: SMP/E cataloged procedure
+* * FDRDSF, FDRCPK, ERBRMFPP, EQQYCAIN, EQQYLTOP, EQQBATCH: 
+* * DFHSTUP: Statistics utility program
+* * DFHJUP: Processes CICS journal data in MVS system logger log streams
+* * FASTVSAM: Manage VSAM files with FASTVSAM by SEA. FASTVSAM transparently replaces IDCAMS REPRO, EXPORT and IMPORT commands
+* * PKUNZIP, PKZIP: Compress utilities
+* * FTPJSF: Transfer Utility
 
 ## In what situation should you install this extension?
 This Kit represent an intermediate stage of CAST methodology or technology, not yet in the product, not yet in the official documentation, not yet in the common practices. I do recommend to use systematically to operate CAST technology at best and serve our customers. This Kit has by definition a limited life-time: content of this Kit is supposed to move in standard product, in standard documentation, or in standard practices.
