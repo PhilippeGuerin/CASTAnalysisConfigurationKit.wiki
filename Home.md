@@ -11,6 +11,7 @@ This kit contains basic set of activities which are recommended for the configur
 
 Launcher
 * ICI86P1 (Procedure): BR Launcher Utility
+
 CTS Utilities
 * CTSDEU: Erase Data
 * CTSMAIL: Email or WTO
@@ -20,6 +21,7 @@ CTS Utilities
 * CTSVDBU: VSAM Database
 * CTSVDBBK: Support the Tape Agent Database
 * CTSXLIST: Export Virtual Volumes onto Physical Volumes
+
 CA Dynam
 * DYNCOMM: Support CA Dynam/T Interface Queue Processing
 * DYNEXTRA: Build the Database Extract for DYNSYNC
@@ -27,6 +29,7 @@ CA Dynam
 * DYNRELSE: Release CA Dynam/T Interface Queues
 * DYNSYNC: Synchronize the CA Dynam/T Databases
 * DYNUPDTE: Update the CA Dynam/T Databases
+
 TMS
 * TMSAGGR: Maintain Data Set Name Blocks
 * TMSAUDEX: Extract TMC Audit Data
@@ -73,16 +76,20 @@ TMS
 * TMSVMVLT: Process the Vault Pattern Description Data Set and TMC Records
 * TMSXTEND: Dynamic TMC Extend Process Control Program
 * TMSPNIT, TMSPRTRS, TMSLSEQ1, TMSFUTR, TMSDELTA, TMSCSEQ1, TMSBSEQ1: Other TMS utilities
+
 TSM
 * TSMSUMDR: TSO / MON Performance Management - CA Product
 * TSMDRVR: TSO / MON Performance Management - CA Product
 * TSMPRMS: TSO / MON Performance Management - CA Product
 * TSMJCL: TSO / MON Performance Management - CA Product
 * TSMLIB: TSO / MON Performance Management - CA Product
+
 MQ
 * MQARCLOG, MQCLRDEL, MQDLQMON, MQMLOAD, MQMUNLD: MQ utilities
+
 SAS
 * SAS, SASHOST, SASSBCLP, SASSBEND, SASSBSTR, SASSDSCI, SASSJJCL, SASSTRLR, SASXA1: SAS utilities
+
 Other file manipulation utilities
 * IEHPROGM: Deleting and renaming datasets; catalog or uncatalog datasets other than VSAM
 * IEHCOMPR: Compares data in sequential datasets.
