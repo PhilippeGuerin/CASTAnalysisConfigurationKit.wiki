@@ -1,11 +1,32 @@
-# Transaction Calibration Kit, v0.1.1
+# Transaction Calibration Kit, v1.0.0
 This kit contains basic set of activities which are recommended for the configuration and address missing links phase. This kit is a starter kit and it is not self-sufficient. The approach is to capitalized and formalized the different setup we should perform on various module of the CAST AIP in order to get easier a good configuration and be enable to get some transaction and cross technology resolution.  
 
 ## What is new in this kit? 
 
 * Advanced JCL file
 
+
 ## What this extension contains?
+
+### Environment Profile: New setup of top APIs for logging. AEX to import in the Environment profile to reduce false links in DLM: (AnalysisConfigKit_EnvProf_Loggers.aex)
+	* Analysis Configuration Kit - Logger SLF4J (38 rules)
+	* Analysis Configuration Kit - Logger Log4j 2 (52 rules)
+	* Analysis Configuration Kit - Logger java.util.logging (19 rules)
+	* Analysis Configuration Kit - Logger Avalon Escalibur (79 rules)
+	* Analysis Configuration Kit - Logger Apache commons logging (12 rules)
+	* Analysis Configuration Kit - Logger JBOSS (40 rules)
+	* Analysis Configuration Kit - Logger Weblogic (40 rules)
+	* Analysis Configuration Kit - Logger ATG (20 rules)
+	* Analysis Configuration Kit - Logger Monolog (8 rules)
+	* Analysis Configuration Kit - Logger Mortbay (5 rules)
+	* Analysis Configuration Kit - Logger Krysalis (10 rules)
+	* Analysis Configuration Kit - Logger Spring (10 rules)
+	* Analysis Configuration Kit - Logger Eclipse (15 rules)
+	* Analysis Configuration Kit - Logger Plexus (15 rules)
+	* Analysis Configuration Kit - Logger Camel (16 rules)
+	* Analysis Configuration Kit - Logger jnlp (4 rules)
+	* Analysis Configuration Kit - Logger Owasp (12 rules)
+	* Analysis Configuration Kit - Logger xwork2 (12 rules)
 
 ### Advanced JCL with the below setup
 
