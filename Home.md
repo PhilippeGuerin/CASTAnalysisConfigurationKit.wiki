@@ -1,4 +1,4 @@
-# Transaction Calibration Kit, v1.1.0
+# Analysis Configuration Kit, v1.1.0
 This kit contains basic set of activities which are recommended for the configuration and address missing links phase. This kit is a starter kit and it is not self-sufficient. The approach is to capitalized and formalized the different setup we should perform on various module of the CAST AIP in order to get easier a good configuration and be enable to get some transaction and cross technology resolution.  
 
 ## What is new in this kit? 
