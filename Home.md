@@ -1,4 +1,4 @@
-# Transaction Calibration Kit, v1.0.0
+# Transaction Calibration Kit, v1.1.0
 This kit contains basic set of activities which are recommended for the configuration and address missing links phase. This kit is a starter kit and it is not self-sufficient. The approach is to capitalized and formalized the different setup we should perform on various module of the CAST AIP in order to get easier a good configuration and be enable to get some transaction and cross technology resolution.  
 
 ## What is new in this kit? 
@@ -8,25 +8,44 @@ This kit contains basic set of activities which are recommended for the configur
 
 ## What this extension contains?
 
-### Environment Profile: New setup of top APIs for logging. AEX to import in the Environment profile to reduce false links in DLM: (AnalysisConfigKit_EnvProf_Loggers.aex)
-	* Analysis Configuration Kit - Logger SLF4J (38 rules)
-	* Analysis Configuration Kit - Logger Log4j 2 (52 rules)
-	* Analysis Configuration Kit - Logger java.util.logging (19 rules)
-	* Analysis Configuration Kit - Logger Avalon Escalibur (79 rules)
-	* Analysis Configuration Kit - Logger Apache commons logging (12 rules)
-	* Analysis Configuration Kit - Logger JBOSS (40 rules)
-	* Analysis Configuration Kit - Logger Weblogic (40 rules)
-	* Analysis Configuration Kit - Logger ATG (20 rules)
-	* Analysis Configuration Kit - Logger Monolog (8 rules)
-	* Analysis Configuration Kit - Logger Mortbay (5 rules)
-	* Analysis Configuration Kit - Logger Krysalis (10 rules)
-	* Analysis Configuration Kit - Logger Spring (10 rules)
-	* Analysis Configuration Kit - Logger Eclipse (15 rules)
-	* Analysis Configuration Kit - Logger Plexus (15 rules)
-	* Analysis Configuration Kit - Logger Camel (16 rules)
-	* Analysis Configuration Kit - Logger jnlp (4 rules)
-	* Analysis Configuration Kit - Logger Owasp (12 rules)
-	* Analysis Configuration Kit - Logger xwork2 (12 rules)
+### Environment Profile: New API configured in Environment profile to reduce false links in DLM (A for annotation and P for Parametrization):
+This kit now contains previous Environment Profile Extension from Arnaud. 
+
+               * Analysis Configuration Kit - Logger Log4j 2 (52P - 4A)
+* Analysis Configuration Kit - Logger Apache commons logging (12P)
+               * Analysis Configuration Kit - Logger ATG (20P)
+               * Analysis Configuration Kit - Logger Avalon Escalibur (79P)
+               * Analysis Configuration Kit - Logger Camel (16P)
+               * Analysis Configuration Kit - Logger Eclipse (15P)
+               * Analysis Configuration Kit - Logger java.util.logging (19P)
+               * Analysis Configuration Kit - Logger JBOSS (40 P)
+               * Analysis Configuration Kit - Logger JBOSS Seam 2.2.2 (12 P)
+               * Analysis Configuration Kit - Logger jnlp (4 P)
+               * Analysis Configuration Kit - Logger Krysalis (10 P)
+               * Analysis Configuration Kit - Logger Monolog (8 P)
+               * Analysis Configuration Kit - Logger SLF4J (38 P)
+               * Analysis Configuration Kit - Logger Plexus (15 P)
+               * Analysis Configuration Kit - Logger Mortbay (5 P)
+               * Analysis Configuration Kit - Logger Weblogic (40 P)
+               * Analysis Configuration Kit - Logger xwork2 (12 P)
+               * Analysis Configuration Kit - Bean Validation API (18A)
+               * Analysis Configuration Kit - EasyMock (3A)
+               * Analysis Configuration Kit - JAX-WS (5A)
+               * Analysis Configuration Kit - JAXB (29A)
+               * Analysis Configuration Kit - jBehave (3A)
+               * Analysis Configuration Kit - JSE org.w3c.dom (9P)
+               * Analysis Configuration Kit - JUnit annotations to ignore (12A)
+               * Analysis Configuration Kit - Lombok (14A)
+               * Analysis Configuration Kit - MeltingPot (11A)
+               * Analysis Configuration Kit - Mokito (4A)
+               * Analysis Configuration Kit - PowerMock (9A)
+               * Analysis Configuration Kit - Spring Framework 3.x add-on (35P - 11A)
+               * Analysis Configuration Kit - TestNG (6A)
+               * Analysis Configuration Kit - Logger Spring (10 P)
+               * Analysis Configuration Kit - Logger Owasp (12 P)
+               * Analysis Configuration Kit - Unit Test Unitils (7A)
+               * Analysis Configuration Kit - XStream (6A)
+
 
 ### Advanced JCL with the below setup
 
@@ -140,7 +159,7 @@ This Kit represent an intermediate stage of CAST methodology or technology, not 
 ## Configuration Kit Support versions
 Some configuration are available in this extension for:
 * CAST AIP 8.1.x
-* CAST AIP 8.2.0 Beta
+* CAST AIP 8.2.x 
 
 ## Function Point, Quality and Sizing support
 
