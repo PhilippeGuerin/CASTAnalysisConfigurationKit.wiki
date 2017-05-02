@@ -4,7 +4,7 @@ This kit contains basic set of activities which are recommended for the configur
 ## What is new in this kit? 
 
 * Advanced JCL file
-*Environment Profile file for JEE
+* Environment Profile file for JEE
 
 
 ## What this extension contains?
