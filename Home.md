@@ -1,16 +1,15 @@
-# Analysis Configuration Kit, v1.1.1
+# Analysis Configuration Kit, v1.1.3
 This kit contains basic set of activities which are recommended for the configuration and address missing links phase. This kit is a starter kit and it is not self-sufficient. The approach is to capitalized and formalized the different setup we should perform on various module of the CAST AIP in order to get easier a good configuration and be enable to get some transaction and cross technology resolution.  
 
 ## What is new in this kit? 
-
-* Advanced JCL file
-* Environment Profile file for JEE
-
+* Script to keep server up to date in term of extension.
+* Script to keep a local/mngt/central up to date in term of extension already uploaded by the above script.	
+* New API configured in Environment profile to reduce false links in DLM (A for annotation and P for Parametrization):
+  - Analysis Configuration Kit - Spring Framework 3.x add-on (+ 5A)
 
 ## What this extension contains?
 
 ### Environment Profile: New API configured in Environment profile to reduce false links in DLM (A for annotation and P for Parametrization):
-This kit now contains previous Environment Profile Extension from Arnaud. 
 
 * Analysis Configuration Kit - Logger Log4j 2 (52P - 4A)
 * Analysis Configuration Kit - Logger Apache commons logging (12P)
@@ -40,13 +39,16 @@ This kit now contains previous Environment Profile Extension from Arnaud.
 * Analysis Configuration Kit - MeltingPot (11A)
 * Analysis Configuration Kit - Mokito (4A)
 * Analysis Configuration Kit - PowerMock (9A)
-* Analysis Configuration Kit - Spring Framework 3.x add-on (35P - 11A)
+* Analysis Configuration Kit - Spring Framework 3.x add-on (35P - 16A)
 * Analysis Configuration Kit - TestNG (6A)
 * Analysis Configuration Kit - Logger Spring (10 P)
 * Analysis Configuration Kit - Logger Owasp (12 P)
 * Analysis Configuration Kit - Unit Test Unitils (7A)
 * Analysis Configuration Kit - XStream (6A)
 
+### Scripts
+* Script to keep server up to date in term of extension.
+* Script to keep a local/mngt/central up to date in term of extension already uploaded by the above script.
 
 ### Advanced JCL with the below setup
 
