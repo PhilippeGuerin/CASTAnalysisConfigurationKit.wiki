@@ -2,14 +2,13 @@
 This kit contains basic set of activities which are recommended for the configuration and address missing links phase. This kit is a starter kit and it is not self-sufficient. The approach is to capitalized and formalized the different setup we should perform on various module of the CAST AIP in order to get easier a good configuration and be enable to get some transaction and cross technology resolution.  
 
 ## What is new in this kit? 
-	* New API configured in Environment profile to reduce false links in DLM (A for annotation and P for Parametrization):
+### New API configured in Environment profile to reduce false links in DLM (A for annotation and P for Parametrization):
 		* Analysis Configuration Kit - Guava 18.0 add-on (+ 4A)
 		* Analysis Configuration Kit - Jackson 2.0 add-on (+ 30A)
 		* Analysis Configuration Kit - Lombok add-on (+ 1A)
 		* Analysis Configuration Kit - Spring Boot add-on (+ 13A)
 		* Analysis Configuration Kit - Spring Security add-on (+ 4A)
 		* Analysis Configuration Kit - XStream add-on (+ 4A)
-	</releaseNotes>
 
 ## What this extension contains?
 
