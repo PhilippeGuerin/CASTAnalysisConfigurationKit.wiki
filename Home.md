@@ -1,11 +1,15 @@
-# Analysis Configuration Kit, v1.1.3
+# Analysis Configuration Kit, v1.1.4
 This kit contains basic set of activities which are recommended for the configuration and address missing links phase. This kit is a starter kit and it is not self-sufficient. The approach is to capitalized and formalized the different setup we should perform on various module of the CAST AIP in order to get easier a good configuration and be enable to get some transaction and cross technology resolution.  
 
 ## What is new in this kit? 
-* Script to keep server up to date in term of extension.
-* Script to keep a local/mngt/central up to date in term of extension already uploaded by the above script.	
-* New API configured in Environment profile to reduce false links in DLM (A for annotation and P for Parametrization):
-  - Analysis Configuration Kit - Spring Framework 3.x add-on (+ 5A)
+	* New API configured in Environment profile to reduce false links in DLM (A for annotation and P for Parametrization):
+		* Analysis Configuration Kit - Guava 18.0 add-on (+ 4A)
+		* Analysis Configuration Kit - Jackson 2.0 add-on (+ 30A)
+		* Analysis Configuration Kit - Lombok add-on (+ 1A)
+		* Analysis Configuration Kit - Spring Boot add-on (+ 13A)
+		* Analysis Configuration Kit - Spring Security add-on (+ 4A)
+		* Analysis Configuration Kit - XStream add-on (+ 4A)
+	</releaseNotes>
 
 ## What this extension contains?
 
@@ -35,7 +39,7 @@ This kit contains basic set of activities which are recommended for the configur
 * Analysis Configuration Kit - jBehave (3A)
 * Analysis Configuration Kit - JSE org.w3c.dom (9P)
 * Analysis Configuration Kit - JUnit annotations to ignore (12A)
-* Analysis Configuration Kit - Lombok (14A)
+* Analysis Configuration Kit - Lombok (15A)
 * Analysis Configuration Kit - MeltingPot (11A)
 * Analysis Configuration Kit - Mokito (4A)
 * Analysis Configuration Kit - PowerMock (9A)
@@ -44,7 +48,11 @@ This kit contains basic set of activities which are recommended for the configur
 * Analysis Configuration Kit - Logger Spring (10 P)
 * Analysis Configuration Kit - Logger Owasp (12 P)
 * Analysis Configuration Kit - Unit Test Unitils (7A)
-* Analysis Configuration Kit - XStream (6A)
+* Analysis Configuration Kit - XStream (11A)
+* Analysis Configuration Kit - Guava 18.0 add-on (4A)
+* Analysis Configuration Kit - Jackson 2.0 add-on (30A)
+* Analysis Configuration Kit - Spring Boot add-on (13A)
+* Analysis Configuration Kit - Spring Security add-on (4A)
 
 ### Scripts
 * Script to keep server up to date in term of extension.
